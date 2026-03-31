@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pollo Granjero</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>🍗 Pollo Granjero</h2>
+  <div>
+    <a href="#menu">Menú</a>
+    <a href="#promo">Promos</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header>
+  <div class="hero-text reveal">
+    <h1>El pollo más crujiente de la ciudad</h1>
+    <p>Preparado al momento, caliente y delicioso</p>
+    <a href="#" class="btn">Pedir ahora</a>
+  </div>
+</header>
+
+<!-- MENÚ -->
+<section id="menu">
+  <h2 class="reveal">Nuestro Menú</h2>
+
+  <div class="grid">
+    <div class="card reveal">
+      <h3>Combo Clásico</h3>
+      <p>2 piezas + papas + bebida</p>
+      <span>Q25</span>
+      <a href="#" class="btn-small">Pedir</a>
+    </div>
+
+    <div class="card reveal">
+      <h3>Combo Familiar</h3>
+      <p>8 piezas + papas + bebidas</p>
+      <span>Q95</span>
+      <a href="#" class="btn-small">Pedir</a>
+    </div>
+
+    <div class="card reveal">
+      <h3>Mega Combo</h3>
+      <p>12 piezas + complementos</p>
+      <span>Q140</span>
+      <a href="#" class="btn-small">Pedir</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO -->
+<section id="promo">
+  <div class="promo-box reveal">
+    <h2>🔥 Promo Especial</h2>
+    <p>6 piezas por Q50 - Solo hoy</p>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <h2 class="reveal">Haz tu pedido ahora</h2>
+  <p class="reveal">Atención rápida por WhatsApp</p>
+  <a href="#" class="btn reveal">Escribir ahora</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Pollo Granjero</p>
+</footer>
+
+<!-- BOTÓN WHATSAPP -->
+<a href="#" class="whatsapp">💬</a>
+
+<!-- JS ANIMACIONES -->
+<script>
+const elements = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('active');
+    }
+  });
+});
+
+elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
